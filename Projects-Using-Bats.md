@@ -10,3 +10,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
 * **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
+* **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
