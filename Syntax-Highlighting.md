@@ -5,3 +5,4 @@ Extended syntax support is available for the following editors:
 * **Sublime Text 2** - [sublime-bats](https://github.com/jverdeyen/sublime-bats)
 * **TextMate** - [Bats.tmbundle](https://github.com/drnic/Bats.tmbundle)
 * **Vim** - [bats.vim](https://github.com/vim-scripts/bats.vim)
+* **Vim** - [bats.snippets](https://github.com/jjasghar/snipmate-snippets/blob/master/snippets/bats.snippets)
