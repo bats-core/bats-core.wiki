@@ -13,3 +13,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
 * **[Shy](https://github.com/aaronroyer/shy)** - https://github.com/aaronroyer/shy/tree/master/test
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
+* **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
