@@ -15,3 +15,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
+* **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
