@@ -17,3 +17,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
+* **[github-markdown-toc]** - https://github.com/ekalinin/github-markdown-toc/master/tests
