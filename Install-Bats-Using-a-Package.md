@@ -19,6 +19,6 @@ For example, to install Bats on openSUSE 13.2:
  1. Click on the link corresponding to the distribution.
  2. Add the linked-to "download repository" as a zypper repository:
 
-        zypper add -f http://download.opensuse.org/repositories/devel:/tools/openSUSE_13.2 devel-tools
+        zypper ar -f http://download.opensuse.org/repositories/devel:/tools/openSUSE_13.2 devel-tools
 
  3. Install bats the usual way: ``zypper in bats``
