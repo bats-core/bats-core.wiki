@@ -10,6 +10,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/master/tests
+* **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
