@@ -6,6 +6,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/master/spec/integration
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
+* **[docker-swarm](https://github.com/docker/swarm)** - https://github.com/docker/swarm/tree/master/test
 * **[dokku](https://github.com/progrium/dokku)** - https://github.com/progrium/dokku/tree/master/tests/unit
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
