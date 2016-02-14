@@ -8,6 +8,8 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
 * **[docker-swarm](https://github.com/docker/swarm)** - https://github.com/docker/swarm/tree/master/test
 * **[dokku](https://github.com/progrium/dokku)** - https://github.com/progrium/dokku/tree/master/tests/unit
+* **[Ellipsis](https://github.com/ellipsis/ellipsis)** - https://github.com/ellipsis/ellipsis/tree/master/test
+* **[Ellipsis-TPM](https://github.com/ellipsis/ellipsis-tpm)** - https://github.com/ellipsis/ellipsis-tpm/tree/master/test
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/master/tests
