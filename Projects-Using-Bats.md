@@ -12,6 +12,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Ellipsis-TPM](https://github.com/ellipsis/ellipsis-tpm)** - https://github.com/ellipsis/ellipsis-tpm/tree/master/test
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
+* **[Freight](https://github.com/freight-team/freight/)** - https://github.com/freight-team/freight/tree/master/test
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/master/tests
 * **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
