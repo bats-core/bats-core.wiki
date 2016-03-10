@@ -14,7 +14,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
 * **[Freight](https://github.com/freight-team/freight/)** - https://github.com/freight-team/freight/tree/master/test
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/master/tests
-* **[git-secret](https://github.com/sobolevn/git-secret)** - https://github.com/sobolevn/git-secret
+* **[git-secret](https://github.com/sobolevn/git-secret)** - https://github.com/sobolevn/git-secret/tree/master/tests
 * **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
