@@ -47,3 +47,16 @@ pacaur -Sa bats-git
 
 [archlinux-aur]: https://wiki.archlinux.org/index.php/Arch_User_Repository
 [archlinux-aur-helpers]: https://wiki.archlinux.org/index.php/AUR_helpers
+
+
+
+## Mac OSX
+
+Bats is available for Mac OSX using brew. 
+If you don’t have brew already, discover it and install it [here](http://brew.sh).
+
+
+```
+brew install bats
+```
+
