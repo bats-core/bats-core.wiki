@@ -60,3 +60,8 @@ If you don’t have brew already, discover it and install it [here](http://brew.
 brew install bats
 ```
 
+## Installation with [bpkg](https://github.com/bpkg/bpkg)
+
+```bash
+$ bpkg install -g sstephenson/bats
+```
