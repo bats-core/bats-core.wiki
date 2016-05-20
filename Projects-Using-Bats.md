@@ -30,3 +30,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[spacecat](https://github.com/telemachus/spacecat)** - https://github.com/telemachus/spacecat/tree/master/test
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec/tree/master/test)** - https://github.com/rcaloras/bash-preexec/tree/master/test
+* **[shellfactory](https://github.com/cchaudier/shellfactory)** - https://github.com/cchaudier/shellfactory
