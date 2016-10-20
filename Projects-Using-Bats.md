@@ -24,7 +24,6 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
-* **[quotecat](https://github.com/telemachus/quotecat)** - https://github.com/telemachus/quotecat/tree/master/test
 * **[rbenv](https://github.com/sstephenson/rbenv)** - https://github.com/sstephenson/rbenv/tree/master/test
 * **[ruby-build](https://github.com/sstephenson/ruby-build)** - https://github.com/sstephenson/ruby-build/tree/master/test
 * **[runC](https://github.com/opencontainers/runc)** - https://github.com/opencontainers/runc/tree/master/tests/integration
