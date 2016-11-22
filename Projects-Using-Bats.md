@@ -6,6 +6,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/master/spec/integration
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
+* **[BSFL](https://github.com/SkypLabs/bsfl)** - https://github.com/SkypLabs/bsfl/tree/master/test
 * **[cf4ocl](https://github.com/fakenmc/cf4ocl)** - https://github.com/fakenmc/cf4ocl/tree/master/tests/utils
 * **[docker-machine](https://github.com/docker/machine)** - https://github.com/docker/machine/tree/master/test/integration
 * **[docker-swarm](https://github.com/docker/swarm)** - https://github.com/docker/swarm/tree/master/test
