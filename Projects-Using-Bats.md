@@ -15,6 +15,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Ellipsis](https://github.com/ellipsis/ellipsis)** - https://github.com/ellipsis/ellipsis/tree/master/test
 * **[Ellipsis-TPM](https://github.com/ellipsis/ellipsis-tpm)** - https://github.com/ellipsis/ellipsis-tpm/tree/master/test
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
+* **[Ethereum Classic](https://github.com/ethereumproject/go-ethereum)** - https://github.com/ethereumproject/go-ethereum
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
 * **[Freight](https://github.com/freight-team/freight/)** - https://github.com/freight-team/freight/tree/master/test
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/tree/master/tests
