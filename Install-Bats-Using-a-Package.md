@@ -14,6 +14,12 @@ sudo apt-get update
 sudo apt-get install bats
 ```
 
+## Fedora
+
+```
+sudo dnf install bats
+```
+
 ## openSUSE
 
 Bats is available for openSUSE Tumbleweed, as well as for openSUSE Leap 42.1
