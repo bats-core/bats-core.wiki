@@ -8,6 +8,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
 * **[BSFL](https://github.com/SkypLabs/bsfl)** - https://github.com/SkypLabs/bsfl/tree/master/test
 * **[cf4ocl](https://github.com/fakenmc/cf4ocl)** - https://github.com/fakenmc/cf4ocl/tree/master/tests/utils
+* **[clitic](https://github.com/sthesing/clitic)** - https://github.com/sthesing/clitic/blob/master/tests
 * **[dock](https://github.com/brigade/dock)** - https://github.com/brigade/dock/tree/master/test
 * **[docker-machine](https://github.com/docker/machine)** - https://github.com/docker/machine/tree/master/test/integration
 * **[docker-mailserver](https://github.com/tomav/docker-mailserver)** - https://github.com/tomav/docker-mailserver/tree/master/test
