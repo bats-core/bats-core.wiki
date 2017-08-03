@@ -23,6 +23,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Freight](https://github.com/freight-team/freight/)** - https://github.com/freight-team/freight/tree/master/test
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/tree/master/tests
 * **[git-secret](https://github.com/sobolevn/git-secret)** - https://github.com/sobolevn/git-secret/tree/master/tests
+* **[google-fluentd](https://github.com/GoogleCloudPlatform/google-fluentd)** - https://github.com/GoogleCloudPlatform/google-fluentd/tree/master/bats
 * **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[hcm](https://github.com/timgreen/hcm)** - https://github.com/timgreen/hcm/tree/master/tests
