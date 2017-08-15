@@ -27,6 +27,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[hcm](https://github.com/timgreen/hcm)** - https://github.com/timgreen/hcm/tree/master/tests
+* **[homeshick](https://github.com/andsens/homeshick)** - https://github.com/andsens/homeshick/tree/master/test/suites
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
