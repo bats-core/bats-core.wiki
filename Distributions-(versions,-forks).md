@@ -1,5 +1,5 @@
-Since main-line development is stalled until 1.0 ([#150](../../issues/150)), forks are bound to solve various issues in their own way. 
-Also note `Road to v1.0` [#196](../../issues/196)
+Since main-line development is stalled until 1.0 ([#150](../issues/150)), forks are bound to solve various issues in their own way. 
+Also note `Road to v1.0` [#196](../issues/196)
 
 ## Bash Forks
 
@@ -15,4 +15,4 @@ Also started [CI test setup](https://travis-ci.org/bvberkum/bats), and made some
 
 ### [fishtape](/fisherman/fishtape)
 
-- Clone/port for Fish users [#133](../../issues/133)
+- Clone/port for Fish users [#133](../issues/133)
