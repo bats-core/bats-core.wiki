@@ -4,6 +4,7 @@ If your open-source project uses Bats, please link to its test suite below.
 
 * **[Adept](https://github.com/technopagan/adept-jpg-compressor)** - https://github.com/technopagan/adept-jpg-compressor/tree/master/unittests
 * **[Ansible Silo](https://groupon.github.io/ansible-silo/)** - https://github.com/groupon/ansible-silo/blob/master/tests/functional
+* **[Artillery.io](https://github.com/shoreditch-ops/artillery/tree/master/test/testcases)** - https://github.com/shoreditch-ops/artillery/tree/master/test/testcases
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/master/spec/integration
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
 * **[backup-docker-to-ftp](https://github.com/edouard-lopez/backup-docker-to-ftp)** - https://github.com/edouard-lopez/backup-docker-to-ftp/blob/master/test_backup.bats
