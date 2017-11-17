@@ -33,6 +33,8 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[homeshick](https://github.com/andsens/homeshick)** - https://github.com/andsens/homeshick/tree/master/test/suites
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
+* **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
+* **[jenkinsci/docker](https://github.com/jenkinsci/docker)** - https://github.com/jenkinsci/docker/tree/master/tests
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[openvpn-unroot](https://github.com/wknapik/openvpn-unroot)** - https://github.com/wknapik/openvpn-unroot/tree/master/test
