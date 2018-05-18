@@ -50,7 +50,22 @@ pacaur -Sa bats-git
 [archlinux-aur]: https://wiki.archlinux.org/index.php/Arch_User_Repository
 [archlinux-aur-helpers]: https://wiki.archlinux.org/index.php/AUR_helpers
 
+## Alpine Linux
 
+To install the old, `sstephenson` bats
+```
+# coreutils is needed because busybox `readlink` is not supported by BATS
+sudo apk add coreutils bats
+sudo apk add ncurses # Needed to support 'pretty' output
+```
+
+to install the newer `bats-core`
+```
+sudo apk add coreutils ncurses
+curl -L https://github.com/bats-core/bats-core/archive/master.zip | unzip -
+sudo bash bats-core-master/install.sh /usr/local
+rm -rf ./bats-core-master
+```
 
 ## Mac OSX
 
