@@ -30,6 +30,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[git-secret](https://github.com/sobolevn/git-secret)** - https://github.com/sobolevn/git-secret/tree/master/tests
 * **[google-fluentd](https://github.com/GoogleCloudPlatform/google-fluentd)** - https://github.com/GoogleCloudPlatform/google-fluentd/tree/master/bats
 * **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
+* **[go-script-bash](https://github.com/mbland/go-script-bash/)** - https://github.com/mbland/go-script-bash/tree/master/tests
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[hcm](https://github.com/timgreen/hcm)** - https://github.com/timgreen/hcm/tree/master/tests
 * **[homeshick](https://github.com/andsens/homeshick)** - https://github.com/andsens/homeshick/tree/master/test/suites
