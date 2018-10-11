@@ -41,6 +41,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[openvpn-unroot](https://github.com/wknapik/openvpn-unroot)** - https://github.com/wknapik/openvpn-unroot/tree/master/test
+* **[PDQTest](https://github.com/declarativesystems/pdqtest)** - https://github.com/declarativesystems/pdqtest
 * **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[rbenv](https://github.com/sstephenson/rbenv)** - https://github.com/sstephenson/rbenv/tree/master/test
 * **[ruby-build](https://github.com/sstephenson/ruby-build)** - https://github.com/sstephenson/ruby-build/tree/master/test
