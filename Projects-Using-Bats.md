@@ -51,3 +51,4 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
 * **[shellfactory](https://github.com/cchaudier/shellfactory)** - https://github.com/cchaudier/shellfactory
 * **[pyenv](https://github.com/pyenv/pyenv)** - https://github.com/pyenv/pyenv/tree/master/test
+* **[ynetd](https://github.com/rwstauner/ynetd)** - https://github.com/rwstauner/ynetd/tree/master/test
