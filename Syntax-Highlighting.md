@@ -3,8 +3,7 @@ Bats will work with standard Bash syntax highlighting in most editors: just add 
 Extended syntax support is available for the following editors:
 
 * **Emacs** - [bats-mode](https://github.com/dougm/bats-mode)
-* **Sublime Text 2** - [sublime-bats](https://github.com/jverdeyen/sublime-bats)
-* **Sublime Text 3** - [bats-syntax-highlight](https://github.com/sptndc/bats-syntax-highlight)
+* **Sublime Text 2/3** - [bats-syntax-highlight](https://github.com/sptndc/bats-syntax-highlight)
 * **TextMate** - [Bats.tmbundle](https://github.com/drnic/Bats.tmbundle)
 * **Vim** - [bats.vim](https://github.com/aliou/bats.vim)
 * **Vim** - [bats.snippets](https://github.com/jjasghar/snipmate-snippets/blob/master/snippets/bats.snippets)
