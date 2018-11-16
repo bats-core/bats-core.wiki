@@ -32,6 +32,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[govmomi](https://github.com/vmware/govmomi)** - https://github.com/vmware/govmomi/tree/master/govc/test
 * **[go-script-bash](https://github.com/mbland/go-script-bash/)** - https://github.com/mbland/go-script-bash/tree/master/tests
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
+* **[has](https://github.com/kdabir/has)** - https://github.com/kdabir/has/blob/master/.hastest.bats
 * **[hcm](https://github.com/timgreen/hcm)** - https://github.com/timgreen/hcm/tree/master/tests
 * **[homeshick](https://github.com/andsens/homeshick)** - https://github.com/andsens/homeshick/tree/master/test/suites
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
