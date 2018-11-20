@@ -14,6 +14,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[build-nginx](https://github.com/jaygooby/build-nginx)** - https://github.com/jaygooby/build-nginx/blob/master/tests/tests.bats
 * **[cf4ocl](https://github.com/fakenmc/cf4ocl)** - https://github.com/fakenmc/cf4ocl/tree/master/tests/utils
 * **[clitic](https://github.com/sthesing/clitic)** - https://github.com/sthesing/clitic/blob/master/tests
+* **[CMCM](https://gitlab.com/lpireyn/cmcm)** - https://gitlab.com/lpireyn/cmcm/blob/master/test
 * **[dock](https://github.com/brigade/dock)** - https://github.com/brigade/dock/tree/master/test
 * **[docker-machine](https://github.com/docker/machine)** - https://github.com/docker/machine/tree/master/test/integration
 * **[docker-mailserver](https://github.com/tomav/docker-mailserver)** - https://github.com/tomav/docker-mailserver/tree/master/test
