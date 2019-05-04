@@ -3,16 +3,20 @@
 You may be able to find Bats pre-packaged for your operating system. If available, such a package may offer a convenient alternative to cloning the Github repository:
 
  * The installation is usually shared by all users on the system.
- * The ``bats`` command will typically be available without configuration of any kind.
- * Updates and bugfixes may be provided via the regular stream of package updates for your system.
+ * The `bats` command will typically be available without configuration of any kind.
+ * Updates and bug fixes may be provided via the regular stream of package updates for your system.
 
 ## Ubuntu
+
+> **Note**: This ppa is packaging 0.4.0 🐼
 
 ```
 sudo add-apt-repository ppa:duggan/bats
 sudo apt-get update
 sudo apt-get install bats
 ```
+
+- [ ] TODO: [make contact with duggan](duggan/bats-packaging) and get `bats-core` packaged.
 
 ## Fedora
 
@@ -76,13 +80,21 @@ If you don’t have brew already, discover and install it [from here](http://bre
 brew install bats-core
 ```
 
-## Installation with [bpkg](https://github.com/bpkg/bpkg)
+## Installation with npm
+
+You can install the [bats-core npm package](https://www.npmjs.com/package/bats) globally with:
+
+```bash
+$ npm install -g bats
+```
+
+## Installation with [bpkg](/bpkg/bpkg)
 
 ```bash
 $ bpkg install -g sstephenson/bats
 ```
 
-## [Basher](/basherpm/basher)
+## Installation with [Basher](/basherpm/basher)
 
 ```
 basher install bats-core/bats-core
