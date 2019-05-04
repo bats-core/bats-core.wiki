@@ -6,6 +6,17 @@ You may be able to find Bats pre-packaged for your operating system. If availabl
  * The `bats` command will typically be available without configuration of any kind.
  * Updates and bug fixes may be provided via the regular stream of package updates for your system.
 
+## Table of Contents
+  * [Ubuntu](#ubuntu)
+  * [Fedora](#fedora)
+  * [openSUSE](#opensuse)
+  * [Arch Linux](#arch-linux)
+  * [Alpine Linux](#alpine-linux)
+  * [Mac OSX](#mac-osx)
+  * [Installation with npm](#installation-with-npm)
+  * [Installation with bpkg](#installation-with--bpkg---bpkg-bpkg-)
+  * [Installation with Basher](#installation-with--basher---basherpm-basher-)
+
 ## Ubuntu
 
 > **Note**: This ppa is packaging 0.4.0 🐼
@@ -101,3 +112,8 @@ basher install bats-core/bats-core
 ```
 
 Which installs the GIT master version. To be able to check out other versions, add this before the command: ``BASHER_FULL_CLONE=true``
+
+
+***
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
