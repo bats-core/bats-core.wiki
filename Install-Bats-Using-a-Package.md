@@ -1,6 +1,6 @@
 # Purpose
 
-You may be able to find Bats pre-packaged for your operating system. If available, such a package may offer a convenient alternative to cloning the Github repository:
+You may be able to find 🦇 Bats pre-packaged for your operating system. If available, such a package may offer a convenient alternative to cloning the Github repository:
 
  * The installation is usually shared by all users on the system.
  * The `bats` command will typically be available without configuration of any kind.
@@ -17,9 +17,12 @@ You may be able to find Bats pre-packaged for your operating system. If availabl
   * [Installation with bpkg](#installation-with--bpkg---bpkg-bpkg-)
   * [Installation with Basher](#installation-with--basher---basherpm-basher-)
 
-## Ubuntu
+## ⭕️ Ubuntu
 
-> **Note**: This ppa is packaging 0.4.0 🐼
+> ⚠️ **Caution**: This repository is packaging 📦 pre-`bats-core` **v0.4.0** [🐼][npm] \
+> See [node/npm][npm] option [below][npm]
+
+[npm]: Install-Bats-Using-a-Package#installation-with-npm
 
 ```
 sudo add-apt-repository ppa:duggan/bats
@@ -27,15 +30,18 @@ sudo apt-get update
 sudo apt-get install bats
 ```
 
-- [ ] TODO: [make contact with duggan](duggan/bats-packaging) and get `bats-core` packaged.
+- [ ] TODO: ☎️ make contact with [@duggan][duggan] and/or [@neurodebian][neurodebian] and get the _current_ `bats-core` packaged 📦 .
 
-## Fedora
+[duggan]: /duggan/bats-packaging
+[neurodebian]: /neurodebian/bats
+
+## 🤠 Fedora
 
 ```
 sudo dnf install bats
 ```
 
-## openSUSE
+## 🦎 openSUSE
 
 Bats is available for openSUSE Tumbleweed, as well as for openSUSE Leap 42.1
 and later releases:
@@ -48,7 +54,7 @@ find a repository containing a package for your target release, or build your
 own package using the sources found there.
 
 
-## Arch Linux
+## 🐧 Arch Linux
 
 Bats is available for Arch Linux. You can install the latest release from the community repository.
 
@@ -65,7 +71,7 @@ pacaur -Sa bats-git
 [archlinux-aur]: https://wiki.archlinux.org/index.php/Arch_User_Repository
 [archlinux-aur-helpers]: https://wiki.archlinux.org/index.php/AUR_helpers
 
-## Alpine Linux
+## 🗻 Alpine Linux
 
 To install the old, `sstephenson` bats
 ```
@@ -82,7 +88,7 @@ sudo bash bats-core-master/install.sh /usr/local
 rm -rf ./bats-core-master
 ```
 
-## Mac OSX
+## 🍎 Mac OSX
 
 Bats is available for Mac OSX using brew. 
 If you don’t have brew already, discover and install it [from here](http://brew.sh).
