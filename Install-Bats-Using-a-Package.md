@@ -83,7 +83,7 @@ sudo apk add ncurses # Needed to support 'pretty' output
 to install the newer `bats-core`
 ```
 sudo apk add coreutils ncurses
-curl -L https://github.com/bats-core/bats-core/archive/master.zip | unzip -
+curl -#L https://github.com/bats-core/bats-core/archive/master.zip | unzip -
 sudo bash bats-core-master/install.sh /usr/local
 rm -rf ./bats-core-master
 ```
@@ -108,7 +108,7 @@ $ npm install -g bats
 ## Installation with [bpkg](/bpkg/bpkg)
 
 ```bash
-$ bpkg install -g sstephenson/bats
+$ bpkg install -g bats-core/bats-core
 ```
 
 ## Installation with [Basher](/basherpm/basher)
