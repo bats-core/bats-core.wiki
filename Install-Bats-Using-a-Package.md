@@ -7,19 +7,19 @@ You may be able to find 🦇 Bats pre-packaged for your operating system. If ava
  * Updates and bug fixes may be provided via the regular stream of package updates for your system.
 
 ## Table of Contents
-  * [Ubuntu](#ubuntu)
-  * [Fedora](#fedora)
-  * [openSUSE](#opensuse)
-  * [Arch Linux](#arch-linux)
-  * [Alpine Linux](#alpine-linux)
-  * [Mac OSX](#mac-osx)
+  * [⭕️ Ubuntu](#-ubuntu)
+  * [🤠 Fedora](#-fedora)
+  * [🦎 openSUSE](#-opensuse)
+  * [🐧 Arch Linux](#-arch-linux)
+  * [🗻 Alpine Linux](#-alpine-linux)
+  * [🍎 Mac OSX](#-mac-osx)
   * [Installation with npm](#installation-with-npm)
   * [Installation with bpkg](#installation-with--bpkg---bpkg-bpkg-)
   * [Installation with Basher](#installation-with--basher---basherpm-basher-)
 
 ## ⭕️ Ubuntu
 
-> ⚠️ **Caution**: This repository is packaging 📦 pre-`bats-core` **v0.4.0** [🐼][npm] \
+> ⚠️ **Caution**: This repository 📦 distributes `sstephenson` bats **v0.4.0** [🐼][npm] \
 > See [node/npm][npm] option [below][npm]
 
 [npm]: Install-Bats-Using-a-Package#installation-with-npm
