@@ -1,6 +1,7 @@
 # Purpose
 
-You may be able to find 🦇 Bats pre-packaged for your operating system. If available, such a package may offer a convenient alternative to cloning the Github repository:
+You may be able to find 🦇 Bats pre-packaged for your operating system or distribution. 
+If available, such a package may offer a convenient alternative to cloning the Github repository:
 
  * The installation is usually shared by all users on the system.
  * The `bats` command will typically be available without configuration of any kind.
@@ -14,8 +15,8 @@ You may be able to find 🦇 Bats pre-packaged for your operating system. If ava
   * [🗻 Alpine Linux](#-alpine-linux)
   * [🍎 Mac OSX](#-mac-osx)
   * [Installation with npm](#installation-with-npm)
-  * [Installation with bpkg](#installation-with--bpkg---bpkg-bpkg-)
-  * [Installation with Basher](#installation-with--basher---basherpm-basher-)
+  * [Installation with bpkg](#installation-with--bpkg)
+  * [Installation with Basher](#installation-with--basher)
 
 ## ⭕️ Ubuntu
 
@@ -122,4 +123,4 @@ Which installs the GIT master version. To be able to check out other versions, a
 
 ***
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<small>Table of Contents partially <a href='https://ecotrust-canada.github.io/markdown-toc/'>generated with <i>markdown-toc</i></a></small>
