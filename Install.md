@@ -2,10 +2,15 @@
 
 [<img alt="Bats logo" align="right" src="https://cdn.jsdelivr.net/gh/jetmartin/bats/icon.png">][bats]
 
-- [[Install Bats Using a Package]]
-- [[Install Bats Using GNU Stow]]
-- [x] ~~TODO:~~ [Install Bats Using Basher](Install-Bats-Using-a-Package#basher)
-- [Adding Bats dependency to Travis CI](#travis-ci---adding-bats-dependency)
+> 📑: links to another wiki page
+
+- [[Install Bats Using a Package]] 📑
+  - incl 🚀 [npm], [basher] and [homebrew] 📑
+- [[Install Bats Using GNU Stow]] 📑
+- Install Bats from [GitHub Release](#install-bats-from-github-release)
+- Install Bats from [GitHub branch archive](#install-bats-from-github-branch-archive)
+- Adding Bats dependency to [Travis CI](#travis-ci---adding-bats-dependency)
+- [More examples](#more-examples)
 
 ## Install Bats from GitHub Release
 
@@ -39,8 +44,9 @@ command -v bats && rm -rf "${batstmp}"
 
 ## Travis CI - adding Bats dependency
 
-If you use Bats for testing builds in [Travis CI][travisci], start with this configuration.
+If you use Bats for testing builds in 🔁[Travis CI][travisci], start with this configuration.
 
+> ℹ️ Note\
 > [`language: bash`][travis-bash] is a Travis CI alias for `language: minimal`
 
 This installs the GitHub `master` branch from source and adds `/usr/local/bin` to the `PATH`.
@@ -80,15 +86,18 @@ script:
 
 </details>
 
+Uncomment the [`addons: apt`][travis-apt] section if you need to install other packages, not included in the [default `xenial` environment][travis-xenial].
+
 ## More examples
 
-More examples in the bats-core [README](/bats-core/bats-core#installation)
+More examples in the bats-core [README](/bats-core/bats-core#installation) 📑
 
-
-Uncomment the [`addons: apt`][travis-apt] section if you need to install other packages, not included in the [default `xenial` environment][travis-xenial].
 
 [bats]: </bats-core/bats-core>
 [travisci]: <https://travis-ci.org>
 [travis-bash]: <https://docs.travis-ci.com/user/languages/minimal-and-generic/#aliases>
 [travis-xenial]: <https://docs.travis-ci.com/user/reference/xenial/>
 [travis-apt]: <https://docs.travis-ci.com/user/installing-dependencies/#installing-packages-with-the-apt-addon>
+[basher]: </bats-core/bats-core/wiki/Install-Bats-Using-a-Package#installation-with-basher>
+[npm]: </bats-core/bats-core/wiki/Install-Bats-Using-a-Package#installation-with-npm>
+[homebrew]: </bats-core/bats-core/wiki/Install-Bats-Using-a-Package#-mac-osx>
