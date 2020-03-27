@@ -20,6 +20,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[docker-mailserver](https://github.com/tomav/docker-mailserver)** - https://github.com/tomav/docker-mailserver/tree/master/test
 * **[docker-swarm](https://github.com/docker/swarm)** - https://github.com/docker/swarm/tree/master/test
 * **[dokku](https://github.com/progrium/dokku)** - https://github.com/progrium/dokku/tree/master/tests/unit
+* **[docopts](https://github.com/docopt/docopts)** - https://github.com/docopt/docopts/tree/master/tests
 * **[Doily](https://github.com/relsqui/doily)** - https://github.com/relsqui/doily/tree/master/tests
 * **[Ellipsis](https://github.com/ellipsis/ellipsis)** - https://github.com/ellipsis/ellipsis/tree/master/test
 * **[Ellipsis-TPM](https://github.com/ellipsis/ellipsis-tpm)** - https://github.com/ellipsis/ellipsis-tpm/tree/master/test
