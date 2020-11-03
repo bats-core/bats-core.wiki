@@ -57,16 +57,12 @@ own package using the sources found there.
 
 ## 🐧 Arch Linux
 
-Bats is available for Arch Linux. You can install the latest release from the community repository.
+> ⚠️ **Caution**: The community repository 📦 distributes `sstephenson` bats **v0.4.0**
+
+Bats is available for Arch Linux via [AUR][archlinux-aur] using your favourite [AUR helper][archlinux-aur-helpers].
 
 ```
-sudo pacman -Sy bash-bats
-```
-
-The development version can be installed from [AUR][archlinux-aur] using your favourite [AUR helper][archlinux-aur-helpers].
-
-```
-pacaur -Sa bats-git
+pacaur -Sa bats-core
 ```
 
 [archlinux-aur]: https://wiki.archlinux.org/index.php/Arch_User_Repository
