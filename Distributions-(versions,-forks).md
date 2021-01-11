@@ -3,6 +3,6 @@ Also note `Road to v1.0` [#196](/sstephenson/bats/issues/196)
 
 ## Fish Shell
 
-### [fishtape](/fisherman/fishtape)
+### [Fishtape](/jorgebucaran/fishtape)
 
-- Clone/port for Fish users [#133](/sstephenson/bats/issues/133)
+- TAP-producing test runner for Fish [#133](/sstephenson/bats/issues/133)
