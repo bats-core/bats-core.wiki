@@ -88,10 +88,6 @@ script:
 
 Uncomment the [`addons: apt`][travis-apt] section if you need to install other packages, not included in the [default `xenial` environment][travis-xenial].
 
-## More examples
-
-More examples in the bats-core [README](/bats-core/bats-core#installation) 📑
-
 
 [bats]: </bats-core/bats-core>
 [travisci]: <https://travis-ci.org>
