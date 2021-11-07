@@ -39,22 +39,23 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[hcm](https://github.com/timgreen/hcm)** - https://github.com/timgreen/hcm/tree/master/tests
 * **[homeshick](https://github.com/andsens/homeshick)** - https://github.com/andsens/homeshick/tree/master/test/suites
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
-* **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
-* **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
 * **[jenkinsci/docker](https://github.com/jenkinsci/docker)** - https://github.com/jenkinsci/docker/tree/master/tests
+* **[linode/linode-cli](https://github.com/linode/linode-cli)** -- https://github.com/linode/linode-cli/tree/master/test
+* **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
+* **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
+* **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[openvpn-unroot](https://github.com/wknapik/openvpn-unroot)** - https://github.com/wknapik/openvpn-unroot/tree/master/test
 * **[PDQTest](https://github.com/declarativesystems/pdqtest)** - https://github.com/declarativesystems/pdqtest
-* **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
+* **[phpenv](https://github.com/sptndc/phpenv)** - https://github.com/sptndc/phpenv/tree/master/test
+* **[pyenv](https://github.com/pyenv/pyenv)** - https://github.com/pyenv/pyenv/tree/master/test
 * **[rbenv](https://github.com/sstephenson/rbenv)** - https://github.com/sstephenson/rbenv/tree/master/test
 * **[ruby-build](https://github.com/sstephenson/ruby-build)** - https://github.com/sstephenson/ruby-build/tree/master/test
 * **[runC](https://github.com/opencontainers/runc)** - https://github.com/opencontainers/runc/tree/master/tests/integration
+* **[shellfactory](https://gitlab.com/cchaudier/shellfactory)** - https://gitlab.com/cchaudier/shellfactory
 * **[Shy](https://github.com/aaronroyer/shy)** - https://github.com/aaronroyer/shy/tree/master/test
 * **[spacecat](https://github.com/telemachus/spacecat)** - https://github.com/telemachus/spacecat/tree/master/test
-* **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
-* **[shellfactory](https://gitlab.com/cchaudier/shellfactory)** - https://gitlab.com/cchaudier/shellfactory
-* **[pyenv](https://github.com/pyenv/pyenv)** - https://github.com/pyenv/pyenv/tree/master/test
-* **[ynetd](https://github.com/rwstauner/ynetd)** - https://github.com/rwstauner/ynetd/tree/master/test
-* **[phpenv](https://github.com/sptndc/phpenv)** - https://github.com/sptndc/phpenv/tree/master/test
 * **[Toolbox](https://github.com/containers/toolbox)** - https://github.com/containers/toolbox/tree/main/test/system
+* **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
+* **[ynetd](https://github.com/rwstauner/ynetd)** - https://github.com/rwstauner/ynetd/tree/master/test
