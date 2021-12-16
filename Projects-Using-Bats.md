@@ -43,6 +43,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[linode/linode-cli](https://github.com/linode/linode-cli)** -- https://github.com/linode/linode-cli/tree/master/test
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
 * **[lx_kitchen (LX container tests)](https://github.com/bixu/lx_kitchen)** - https://github.com/bixu/lx_kitchen/tree/master/test/integration/default/bats
+* **[makedeb](https://github.com/makedeb/makedeb)** - https://github.com/makedeb/makedeb/tree/alpha/test
 * **[msu](https://github.com/GochoMugo/msu)** - https://github.com/GochoMugo/msu/tree/master/test
 * **[node-build](https://github.com/oinutter/node-build)** - https://github.com/oinutter/nodenv/tree/master/test
 * **[nodenv](https://github.com/oinutter/nodenv)** - https://github.com/oinutter/nodenv/tree/master/test
