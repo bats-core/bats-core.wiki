@@ -9,3 +9,4 @@ Extended syntax support is available for the following editors:
 * **Vim** - [bats.snippets](https://github.com/jjasghar/snipmate-snippets/blob/master/snippets/bats.snippets)
 * **Atom** - [language-bats](https://github.com/jkamenik/language-bats)
 * **VSCode** - [bats](https://marketplace.visualstudio.com/items?itemName=jetmartin.bats)
+* **JetBrains IDEs** - [BashSupport Pro](https://www.bashsupport.com/manual/bats-core/) (paid software)
