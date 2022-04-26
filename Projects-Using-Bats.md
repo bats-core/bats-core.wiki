@@ -38,6 +38,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[grunt-install](https://github.com/GochoMugo/grunt-install)** - https://github.com/GochoMugo/grunt-install/tree/master/test
 * **[has](https://github.com/kdabir/has)** - https://github.com/kdabir/has/blob/master/.hastest.bats
 * **[hcm](https://github.com/timgreen/hcm)** - https://github.com/timgreen/hcm/tree/master/tests
+* **[helm-secrets](https://github.com/jkroepke/helm-secrets)** - https://github.com/jkroepke/helm-secrets/tree/main/tests
 * **[homeshick](https://github.com/andsens/homeshick)** - https://github.com/andsens/homeshick/tree/master/test/suites
 * **[Idol](https://github.com/kaizoku0506/idol)** - https://github.com/kaizoku0506/idol
 * **[jenkinsci/docker](https://github.com/jenkinsci/docker)** - https://github.com/jenkinsci/docker/tree/master/tests
