@@ -12,6 +12,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Bashlets](https://github.com/reale/bashlets)** - https://github.com/reale/bashlets/tree/master/tests
 * **[🐝 bee - bash automation](https://github.com/sschmid/bee)** - https://github.com/sschmid/bee/tree/main/test
 * **[Bork](https://github.com/skylarmacdonald/bork)** - https://github.com/skylarmacdonald/bork/tree/main/test
+* **[Boundary](https://github.com/hashicorp/boundary/tree/main/internal/tests/cli)** - https://github.com/hashicorp/boundary/tree/main/internal/tests/cli
 * **[BSFL](https://github.com/SkypLabs/bsfl)** - https://github.com/SkypLabs/bsfl/tree/master/test
 * **[build-nginx](https://github.com/jaygooby/build-nginx)** - https://github.com/jaygooby/build-nginx/blob/master/tests/tests.bats
 * **[cf4ocl](https://github.com/fakenmc/cf4ocl)** - https://github.com/fakenmc/cf4ocl/tree/master/tests/utils
