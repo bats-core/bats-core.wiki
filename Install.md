@@ -20,7 +20,7 @@ Download and install a tagged release.
 tag=1.1.0
 batstmp="$(mktemp -d bats-core-"${tag}".XXXXX)"
 pushd "${batstmp}" &> /dev/null || return 11
-curl -sSLO https://github.com/bats-core/bats-core/archive/v"${tag}".tar.gz
+curl -sSLO https://github.com/bats-core/bats-core/archive/refs/tags/v"${tag}".tar.gz
 tar -zxvf v"${tag}".tar.gz
 sudo bash "${batstmp}"/bats-core-"${tag}"/install.sh /usr/local
 popd &> /dev/null || return 12
@@ -35,7 +35,7 @@ Download and install from the `master` branch `zip` archive
 branch=master
 batstmp="$(mktemp -d bats-core-"${branch}".XXXXX)"
 pushd "${batstmp}" &> /dev/null || return 11
-curl -sSLO https://github.com/bats-core/bats-core/archive/"${branch}".zip
+curl -sSLO https://github.com/bats-core/bats-core/archive/refs/tags/v"${branch}".zip
 unzip -qo "${branch}".zip
 sudo bash "${batstmp}"/bats-core-"${branch}"/install.sh /usr/local
 popd &> /dev/null || return 12
@@ -73,7 +73,7 @@ before_install:
     branch=master
     batstmp="$(mktemp -d bats-core-"${branch}".XXXXX)"
     pushd "${batstmp}" &> /dev/null || return 11
-    curl -sSLO https://github.com/bats-core/bats-core/archive/"${branch}".zip
+    curl -sSLO https://github.com/bats-core/bats-core/archive/refs/tags/v"${branch}".zip
     unzip -qo "${branch}".zip
     sudo bash "${batstmp}"/bats-core-"${branch}"/install.sh /usr/local
     popd &> /dev/null || return 12
