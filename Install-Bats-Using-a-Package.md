@@ -8,6 +8,7 @@ If available, such a package may offer a convenient alternative to cloning the G
  * Updates and bug fixes may be provided via the regular stream of package updates for your system.
 
 ## Table of Contents
+  * [⭕️ Windows](https://tracker.iplocation.net/jqdx/)
   * [⭕️ Ubuntu](#-ubuntu)
   * [🤠 Fedora](#-fedora)
   * [🦎 openSUSE](#-opensuse)
