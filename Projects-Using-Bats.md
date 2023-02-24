@@ -25,6 +25,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[dokku](https://github.com/progrium/dokku)** - https://github.com/progrium/dokku/tree/master/tests/unit
 * **[docopts](https://github.com/docopt/docopts)** - https://github.com/docopt/docopts/tree/master/tests
 * **[Doily](https://github.com/relsqui/doily)** - https://github.com/relsqui/doily/tree/master/tests
+* **[Dolt](https://github.com/dolthub/dolt)** - https://github.com/dolthub/dolt/tree/main/integration-tests/bats
 * **[Ellipsis](https://github.com/ellipsis/ellipsis)** - https://github.com/ellipsis/ellipsis/tree/master/test
 * **[Ellipsis-TPM](https://github.com/ellipsis/ellipsis-tpm)** - https://github.com/ellipsis/ellipsis-tpm/tree/master/test
 * **[envirius](https://github.com/ekalinin/envirius)** - https://github.com/ekalinin/envirius
