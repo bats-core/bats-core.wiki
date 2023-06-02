@@ -7,8 +7,6 @@ in issues, comments and source documentation.
 - Also Bats was capitalized as a name by the original developer, not an
   abbreviation.
 
-- See also [[GitHub Issue Labels]].
-
 ### Comments
 
 ```markdown
