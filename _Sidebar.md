@@ -1,7 +1,8 @@
 #### [[Home]]
 
 ##### [[Background]]
-- [OSS using Bats](Projects-Using-Bats)
+- [Projects using Bats](Projects-Using-Bats)
+- [Libraries using Bats](Libraries-Using-Bats)
 - [How it runs tests](Bats-Evaluation-Process)
 
 ##### [[Guides]]
