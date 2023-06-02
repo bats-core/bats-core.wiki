@@ -2,7 +2,7 @@
 
 ##### [[Background]]
 - [Projects using Bats](Projects-Using-Bats)
-- [Libraries using Bats](Libraries-Using-Bats)
+- [Libraries for Bats](Libraries-For-Bats)
 - [How it runs tests](Bats-Evaluation-Process)
 
 ##### [[Guides]]
