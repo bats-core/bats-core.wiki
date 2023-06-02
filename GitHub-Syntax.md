@@ -1,7 +1,7 @@
-This document is for help on GitHub flavour markdown, on the wiki and for use
+This document is for help on GitHub flavor markdown, on the wiki and for use
 in issues, comments and source documentation.
 
-- Wiki names dont carry abbreviations. Iow. filename for Bats HOWTO, is
+- Wiki names don't carry abbreviations. Iow. filename for Bats HOWTO, is
   Bats-Howto.
 
 - Also Bats was capitalized as a name by the original developer, not an
@@ -12,7 +12,7 @@ in issues, comments and source documentation.
 ```markdown
 [//]: # "Here are some comment styles for you, using the opaque part of a URI-ref"
 [//]: # "to store comments as references with unused reference ID's."
-[//]: # (Compatible with online github at least)
+[//]: # (Compatible with online GitHub at least)
 [//]: # (test test test)
 ```
 
