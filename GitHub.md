@@ -4,6 +4,6 @@
 
 [//]: # "TODO add links to other GitHub docs or other wiki's with usable info on GitHub usa"
 
-- When using ``GIT``, take care using the correct filenames and references.
+- When using ``Git``, take care using the correct filenames and references.
   See [[GitHub Syntax]] guide.
  
