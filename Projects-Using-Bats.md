@@ -8,6 +8,10 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/master/spec/integration
 * **[azk](https://github.com/azukiapp/azk)** - https://github.com/azukiapp/azk/tree/pure-bash/test/cli
 * **[backup-docker-to-ftp](https://github.com/edouard-lopez/backup-docker-to-ftp)** - https://github.com/edouard-lopez/backup-docker-to-ftp/blob/master/test_backup.bats
+* **[basalt](https://github.com/bash-bastion/basalt)** - https://github.com/bash-bastion/basalt
+* **[bash-algo](https://github.com/bash-bastion/bash-algo)** - https://github.com/bash-bastion/bash-algo
+* **[bash-core](https://github.com/bash-bastion/bash-core)** - https://github.com/bash-bastion/bash-core
+* **[bash-object](https://github.com/bash-bastion/bash-object)** - https://github.com/bash-bastion/bash-object
 * **[bash-preexec](https://github.com/rcaloras/bash-preexec)** - https://github.com/rcaloras/bash-preexec/tree/master/test
 * **[Bashlets](https://github.com/reale/bashlets)** - https://github.com/reale/bashlets/tree/master/tests
 * **[🐝 bee - bash automation](https://github.com/sschmid/bee)** - https://github.com/sschmid/bee/tree/main/test
