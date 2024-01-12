@@ -11,3 +11,4 @@ There are also unofficial libraries that are not officially supported (supported
 * **[bats-docs](https://github.com/ztombol/bats-docs)** - https://github.com/ztombol/bats-docs
 * **[grayhemp/bats-mock](https://github.com/grayhemp/bats-mock)** - https://github.com/grayhemp/bats-mock
 * **[jasonkarns/bats-mock](https://github.com/jasonkarns/bats-mock)** - https://github.com/jasonkarns/bats-mock
+* **[drevops/bats-helpers](https://github.com/drevops/bats-helpers)** - https://github.com/drevops/bats-helpers
