@@ -58,6 +58,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[openvpn-unroot](https://github.com/wknapik/openvpn-unroot)** - https://github.com/wknapik/openvpn-unroot/tree/master/test
 * **[PDQTest](https://github.com/declarativesystems/pdqtest)** - https://github.com/declarativesystems/pdqtest
 * **[phpenv](https://github.com/sptndc/phpenv)** - https://github.com/sptndc/phpenv/tree/master/test
+* **[podman](https://github.com/containers/podman)** - https://github.com/containers/podman/tree/main/test/system
 * **[pyenv](https://github.com/pyenv/pyenv)** - https://github.com/pyenv/pyenv/tree/master/test
 * **[🔐 pw - password manager](https://github.com/sschmid/pw)** - https://github.com/sschmid/pw/tree/main/test
 * **[rbenv](https://github.com/sstephenson/rbenv)** - https://github.com/sstephenson/rbenv/tree/master/test
@@ -66,6 +67,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Solr](https://github.com/apache/solr)** - https://github.com/apache/solr/tree/main/solr/packaging/test
 * **[shellfactory](https://gitlab.com/cchaudier/shellfactory)** - https://gitlab.com/cchaudier/shellfactory
 * **[Shy](https://github.com/aaronroyer/shy)** - https://github.com/aaronroyer/shy/tree/master/test
+* **[skopeo](https://github.com/containers/skopeo)** - https://github.com/containers/skopeo/tree/main/systemtest
 * **[spacecat](https://github.com/telemachus/spacecat)** - https://github.com/telemachus/spacecat/tree/master/test
 * **[Toolbox](https://github.com/containers/toolbox)** - https://github.com/containers/toolbox/tree/main/test/system
 * **[vagrant-cachier](https://github.com/fgrehm/vagrant-cachier)** - https://github.com/fgrehm/vagrant-cachier/blob/master/spec/acceptance/sanity_check.bats
