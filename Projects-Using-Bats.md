@@ -60,7 +60,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[phpenv](https://github.com/sptndc/phpenv)** - https://github.com/sptndc/phpenv/tree/master/test
 * **[podman](https://github.com/containers/podman)** - https://github.com/containers/podman/tree/main/test/system
 * **[pyenv](https://github.com/pyenv/pyenv)** - https://github.com/pyenv/pyenv/tree/master/test
-* **[🔐 pw - password manager](https://github.com/sschmid/pw)** - https://github.com/sschmid/pw/tree/main/test
+* **[🔐 pw - Terminal Password Manager powered by fzf](https://github.com/sschmid/pw)** - https://github.com/sschmid/pw/tree/main/test
 * **[rbenv](https://github.com/sstephenson/rbenv)** - https://github.com/sstephenson/rbenv/tree/master/test
 * **[ruby-build](https://github.com/sstephenson/ruby-build)** - https://github.com/sstephenson/ruby-build/tree/master/test
 * **[runC](https://github.com/opencontainers/runc)** - https://github.com/opencontainers/runc/tree/master/tests/integration
