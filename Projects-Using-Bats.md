@@ -36,6 +36,7 @@ If your open-source project uses Bats, please link to its test suite below.
 * **[Ethereum Classic](https://github.com/ethereumproject/go-ethereum)** - https://github.com/ethereumproject/go-ethereum
 * **[Foreman](http://theforeman.org)** - https://github.com/theforeman/foreman-bats
 * **[Freight](https://github.com/freight-team/freight/)** - https://github.com/freight-team/freight/tree/master/test
+* **[gilt](https://github.com/retr0h/gilt)** - https://github.com/retr0h/gilt/tree/main/test/integration
 * **[github-markdown-toc](https://github.com/ekalinin/github-markdown-toc)** - https://github.com/ekalinin/github-markdown-toc/tree/master/tests
 * **[git-secret](https://github.com/sobolevn/git-secret)** - https://github.com/sobolevn/git-secret/tree/master/tests
 * **[google-fluentd](https://github.com/GoogleCloudPlatform/google-fluentd)** - https://github.com/GoogleCloudPlatform/google-fluentd/tree/master/bats
