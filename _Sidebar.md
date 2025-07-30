@@ -2,7 +2,7 @@
 
 ##### [[Background]]
 - [Projects using Bats](Projects-Using-Bats)
-- [Libraries for Bats](Libraries-For-Bats)
+- [Libraries for Bats](https://github.com/bats-core/bats-core/wiki/3rd%E2%80%90party-Libraries-for-Bats)
 - [How it runs tests](Bats-Evaluation-Process)
 
 ##### [[Guides]]
