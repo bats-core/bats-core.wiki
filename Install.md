@@ -1,6 +1,6 @@
 # 🦇 Bats Installation Guides
 
-[<img alt="Bats logo" align="right" src="https://cdn.jsdelivr.net/gh/jetmartin/bats/icon.png">][bats]
+[<img alt="Bats logo" align="right" src="https://cdn.jsdelivr.net/gh/bats-core/bats-core/docs/source/assets/light_mode_cube.svg">][bats]
 
 > 📑: links to another wiki page
 
